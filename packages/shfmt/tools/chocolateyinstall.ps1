@@ -7,10 +7,10 @@ $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
 $packageArgs = @{
   packageName    = $packageName
-  url            = 'https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_windows_386.exe'
-  url64bit       = 'https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_windows_amd64.exe'
-  checksum       = 'b6f171113e7359f44d5ffdc93a90b93a7d405aa8847129a6982e10fe4d356f1e'
-  checksum64     = '13629ce28442ca80b6b5a819f7574ab39e1c28c6e26734ca816c9714e04851df'
+  url            = 'https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_windows_386.exe'
+  url64bit       = 'https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_windows_amd64.exe'
+  checksum       = '709ffb287cd4ca76c1e807c3aa11b1c9845f95a20461ce3cb1389681311b3e29'
+  checksum64     = '78a8d36b2e43fb791f47e34a8185f0252da0111dba89f86bc66482d0815859a5'
   checksumType   = 'sha256'
   checksumType64 = 'sha256'
   fileFullPath   = (Join-Path $toolsDir 'shfmt.exe')
