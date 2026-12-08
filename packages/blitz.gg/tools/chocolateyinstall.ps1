@@ -6,8 +6,8 @@ $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 $packageArgs = @{
   packageName    = $packageName
   fileType       = 'exe'
-  url            = 'https://blitz-main.blitz.gg/Blitz-3.0.35.exe'
-  checksum       = '1e23b66499db170718e8d8a1c5bbf95dda31f7472277aa624dc38eea9bd701dd'
+  url            = 'https://blitz-main.blitz.gg/Blitz-3.0.36.exe'
+  checksum       = 'bc15a499bcd15db4c2dd6109fe682b927e55f147abdc53f9db17fd256ddaef2f'
   checksumType   = 'sha256'
   silentArgs     = '/S'
 }
