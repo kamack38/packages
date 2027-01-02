@@ -7,8 +7,8 @@ $rootfsPath = Join-Path $toolsDir 'rootfs.tar.gz'
 
 $packageArgs = @{
   packageName   = $packageName
-  url           = 'https://github.com/sileshn/ManjaroWSL2/releases/download/20261201/ManjaroWSL2.zip'
-  checksum      = '7c3fe1e04a71ee4173d0513bae1d08f9a6688e2188982a30c4802efaf207275a'
+  url           = 'https://github.com/sileshn/ManjaroWSL2/releases/download/20270101/ManjaroWSL2.zip'
+  checksum      = '339efa909ea1967f498c1dc48935cec9f48226911fd4ce77b17de4987695d2ad'
   checksumType  = 'sha256'
   unzipLocation = $toolsDir
 }
